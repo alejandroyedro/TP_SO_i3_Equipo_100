@@ -14,3 +14,21 @@ git merge Quintas
 git add .
 git commit -m 
 git push origin main
+
+d-¿Las ramas creadas por BETA y GAMMA quedan con datos actualizados?
+
+No, las ramas no quedan actualizadas automáticamente. 
+Cada rama solo tiene los commits que se hicieron sobre ella.
+
+e-¿Detalle (explique) los problemas que tuvieron al hacer el merge?
+
+Tuvimos problemas porque poníamos mal los comandos y a la vez nos confundíamos de branch. En vez de subir las cosas al main, o bajarlas desde ahí, lo hacíamos con nuestras propias branches y por lo tanto los demás no veían los cambios.
+
+f-¿que debió hacer (todos los comandos) en el punto 7 para poder hacer lo pedido?
+
+git checkout
+git pull origin main
+- Editar el archivo beta.txt, agregando nombre y apellido, salida de ifconfig y hora. (SE HIZO DESDE GIT BASH)
+git add beta.txt
+git commit -m "Agrego datos de Gamma en beta.txt"
+git push origin
