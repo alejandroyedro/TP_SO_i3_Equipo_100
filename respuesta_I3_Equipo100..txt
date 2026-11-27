@@ -32,3 +32,13 @@ git pull origin main
 git add beta.txt
 git commit -m "Agrego datos de Gamma en beta.txt"
 git push origin
+
+g-¿que debió hacer(todos los comandos) en el punto 8 para poder hacer lo pedido?
+- Debo estar en la rama de GAMMA: "git switch Quintas"
+- "git pull"
+- "ipconfig"
+- "git add ."
+- "git commit -m 'Punto 8'"
+- "git push"
+- Despues hice un pull request "Agregando el Punto 8"
+
